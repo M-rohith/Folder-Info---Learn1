@@ -1,2 +1,8 @@
 const folderName= process.argv[2];
-console.log(folderName);
+
+if (folderName === undefined){
+    console.log(process.cwd());
+}
+else{
+    console.log(folderName);
+}
