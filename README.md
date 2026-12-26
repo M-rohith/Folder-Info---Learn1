@@ -145,3 +145,5 @@ Scans the folder using its complete path.
    - Total number of subfolders.
    - Total number of items.
    - Combined size of all scanned files.
+
+**Idea from** : https://roadmap.sh/projects/nodejs-folder-info
